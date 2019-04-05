@@ -22,12 +22,10 @@ d) Definições das configurações do projeto.
 e) O que foi estimado e o que foi realizado na primeira iteração.
   Criar banco de dados , tabela contas a pagar/ OK
   Criar formulario para Cadastro de contas /OK
-  Gerar listagem de contas a pagar / OK
-  Criar botao para Editar contas a pagar / NÃO
+  Gerar listagem de contas a pagar / OK 
   Criar botao para Excluir contas a pagar / OK
-  Gerar relatorios de contas a pagar. / NÃO cliente falou que não precisa ser prioriedade.
 f) Problemas enfrentados na primeira iteração e propostas de melhoria para próxima iteração.
-Um pouco mais interação cliente , e programadores . 
+Tempo.
 g) Seleção de História(s) do Usuário para a próxima iteração.
 Terminar a Primeira Iteração os um Itens que falta editar , a Segunda Interação.
 
